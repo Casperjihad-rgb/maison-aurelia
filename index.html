@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON AURÉLIA | Haute Parfumerie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Header -->
+  <header id="navbar">
+    <a href="#" class="logo">Aurélia</a>
+    <nav>
+      <ul>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#story">Maison</a></li>
+        <li><a href="#notes">Notes</a></li>
+        <li><a href="#contact">Private List</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content reveal">
+      <p class="eyebrow">Haute Parfumerie · Paris &amp; Marrakech</p>
+      <h1>The Art of <em>Unforgettable</em> Scent</h1>
+      <p class="hero-subtitle">
+        Rare botanicals, aged oud, and hand-harvested ambergris distilled into timeless extraits de parfum.
+      </p>
+      <a href="#collection" class="btn">Explore Collection</a>
+    </div>
+  </section>
+
+  <!-- Signature Collection -->
+  <section id="collection">
+    <div class="section-header reveal">
+      <span>Signature Extraits</span>
+      <h2>The Collection</h2>
+    </div>
+
+    <div class="collection-grid">
+      <article class="product-card reveal">
+        <div class="img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80"
+            alt="Nuit d'Or Perfume"
+            class="product-img"
+          />
+        </div>
+        <div class="product-info">
+          <div>
+            <div class="note">Oud · Saffron · Amber</div>
+            <h3>Nuit d'Or</h3>
+            <p>A velvety evening elixir opening with Persian saffron over smoky Atlas cedarwood.</p>
+          </div>
+          <div class="product-footer">
+            <span class="price">$290</span>
+            <button class="btn-small" data-name="Nuit d'Or">Acquire</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=800&q=80"
+            alt="Rose Impériale Perfume"
+            class="product-img"
+          />
+        </div>
+        <div class="product-info">
+          <div>
+            <div class="note">Damask Rose · Bergamot · Musk</div>
+            <h3>Rose Impériale</h3>
+            <p>Radiant petals softened by sunlit Calabrian bergamot and white cashmere musk.</p>
+          </div>
+          <div class="product-footer">
+            <span class="price">$265</span>
+            <button class="btn-small" data-name="Rose Impériale">Acquire</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=800&q=80"
+            alt="Éclat Blanc Perfume"
+            class="product-img"
+          />
+        </div>
+        <div class="product-info">
+          <div>
+            <div class="note">Iris · Sandalwood · Vanilla</div>
+            <h3>Éclat Blanc</h3>
+            <p>Luminous Florentine iris wrapped in creamy Mysore sandalwood and smoked vanilla.</p>
+          </div>
+          <div class="product-footer">
+            <span class="price">$280</span>
+            <button class="btn-small" data-name="Éclat Blanc">Acquire</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Maison Story -->
+  <section id="story" class="story">
+    <div class="story-container">
+      <div class="img-wrap reveal">
+        <img
+          src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=900&q=80"
+          alt="Perfume Craftsmanship"
+          class="story-img"
+        />
+      </div>
+      <div class="story-text reveal">
+        <span>Our Heritage</span>
+        <h2>Crafted in Small Batches, Aged to Perfection</h2>
+        <p>
+          Every flacon of Maison Aurélia is macerated for twelve weeks to allow its natural essences to marry in complete darkness.
+        </p>
+        <p>
+          We source our raw ingredients directly from family-owned harvests—from Damask roses picked at dawn to rare resins steeped in tradition.
+        </p>
+        <a href="#contact" class="btn">Request a Discovery Set</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Olfactory Pyramid -->
+  <section id="notes" class="notes-section">
+    <div class="section-header reveal">
+      <span>Olfactory Architecture</span>
+      <h2>The Three Tiers</h2>
+    </div>
+    <div class="notes-grid">
+      <div class="note-box reveal">
+        <span>01</span>
+        <h3>Top Notes</h3>
+        <p>Calabrian Bergamot, Red Saffron, Pink Pepper</p>
+      </div>
+      <div class="note-box reveal">
+        <span>02</span>
+        <h3>Heart Notes</h3>
+        <p>Damask Rose, Florentine Iris, Incense</p>
+      </div>
+      <div class="note-box reveal">
+        <span>03</span>
+        <h3>Base Notes</h3>
+        <p>Aged Oud, Mysore Sandalwood, Golden Amber</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Newsletter -->
+  <footer id="contact">
+    <div class="newsletter reveal">
+      <h3>Join the Private List</h3>
+      <p>Receive early access to limited-edition harvests and private salon invitations.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="emailInput" placeholder="Enter your email address" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="form-feedback" id="formFeedback"></p>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Maison Aurélia. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
